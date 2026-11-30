@@ -1,0 +1,4 @@
+funnel.log
+shots/
+*.pyc
+.DS_Store

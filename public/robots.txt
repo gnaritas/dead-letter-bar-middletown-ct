@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /open
+Disallow: /pixel.gif
+
+Sitemap: https://dead-letter-bar-middletown-ct-demo.up.railway.app/sitemap.xml
