@@ -182,7 +182,8 @@ header = """# _pitch_dead-letter-bar-middletown-ct.send.py — staged pitch send
 # (RDAP/DNS + HTTP, no-redirect, Chrome UA) must STILL not serve brand+Middletown NAP content,
 # and the owner FB intro must STILL render the published email (gated != gone).
 # Draft links carry utm trio + client_reference_id + exactly 1 <img> pixel (gated != no-email rule)
-# Envelope carries sent_msg_id after send: re-run after a crash = resume, NEVER re-send.""".replace("t_CARD", card)
+# Envelope carries sent_msg_id after send: re-run after a crash = resume, NEVER re-send.
+""".replace("t_CARD", card)
 src = src[:i] + header + src[j:]
 
 rep("slug = 'cafe-hazeltree'", "slug = '" + SLUG + "'")
@@ -213,7 +214,7 @@ rep("live Bellingham-titled site", "live Middletown-titled site")
 i = src.index('note=("new_prospect pitch v6 arm ')
 jend = '"follow-up seat card t_424e7c92."))'
 j = src.index(jend) + len(jend)
-new_note = f'''note=("new_prospect pitch v7 arm (subject Website demo for this shop, coin sha256%2 odd); co-hosted service {sid} inside the-plain-bar shell; demo {SLUG}-demo.up.railway.app noindex, 18-route live walk, render sweeps v1+v2 clean, vision claims adjudicated zero; contact = the shop-published FB business email ({email} self-published on its own FB Page intro {fb_url}); {len(words)} core words, 2 utm'd links + open-pixel, client_reference_id=" + token + "; founder bundle ${once}+${mo}/mo {trial}d trial, live checkout object (lane.db live row); inbox fresh: 0 registry businesses on {email}; owner-local tz America/New_York; liveness: own-brand domain matrix still serves no NAP site (RDAP-404/HTTP re-check at send) + m.facebook + desktop FB render email still live (gated != no-email rule); v7 subject no-question-mark; t1 msg_id=" + msg_id + "; relay MAILSENT inbox hit uid=" + (hit['uid'] if hit else '?') + "; t2 nudge due {DUE} via "
+new_note = f'''note=("new_prospect pitch v7 arm (subject Website demo for this shop, coin sha256%2 odd); co-hosted service {sid} inside the-plain-bar shell; demo {SLUG}-demo.up.railway.app noindex, 18-route live walk, render sweeps v1+v2 clean, vision claims adjudicated zero; contact = the shop-published FB business email ({email} self-published on its own FB Page intro {fb_url}); {len(words)} core words, 2 utm'd links + open-pixel, client_reference_id=" + token + "; founder bundle ${once}+${mo}/mo {trial}d trial, live checkout object (lane.db live row); inbox fresh: 0 registry businesses on {email}; owner-local tz America/New_York; liveness: own-brand domain matrix still serves no NAP site (RDAP-404/HTTP re-check at send) + m.facebook + desktop FB render email still live (gated != no-email rule); v7 subject no-question-mark; t1 msg_id=" + msg_id + "; sent-copy read-back uid=" + (hit['uid'] if hit else '?') + "; t2 nudge due {DUE} via "
               "follow-up seat card SENDSEATPLACEHOLDER"))'''
 src = src[:i] + new_note + src[j:]
 
@@ -221,7 +222,7 @@ src = src[:i] + new_note + src[j:]
 i = src.index("'new_prospect v6 pitch (origin card ")
 jend = "+ (hit['uid'] if hit else '?')))"
 j = src.index(jend, i) + len(jend)
-new_ev = ("'new_prospect v7 pitch (origin card t_CARD, seat card SEATPH): 11-30 build+deploy+gates clean; co-host the-plain-bar shell service; ' + subject + ' -> ' + to + '; msg_id=' + msg_id + '; token=' + token + ' (utm+client_reference_id+pixel); ' + str(len(words)) + ' core words; demo live ' + demo_url.split('?')[0] + ' + Stripe checkout 200 + pixel 200; ' + ' FB-published email live ' + to + ' (owner-local America/New_York); relay ok, lane-inbox read-back uid=' + (hit['uid'] if hit else '?')))").replace("t_CARD", card).replace("SEATPH", "SENDSEATPLACEHOLDER")
+new_ev = ("'new_prospect v7 pitch (origin card t_CARD, seat card SEATPH): 11-30 build+deploy+gates clean; co-host the-plain-bar shell service; ' + subject + ' -> ' + env['to'] + '; msg_id=' + msg_id + '; token=' + token + ' (utm+client_reference_id+pixel); ' + str(len(words)) + ' core words; demo live ' + demo_url.split('?')[0] + ' + Stripe checkout 200 + pixel 200; ' + ' FB-published email live ' + env['to'] + ' (owner-local America/New_York); relay lane-mailbox-proven at build (drill token DLB-RESUME-1130), sent-copy read-back uid=' + (hit['uid'] if hit else '?')))").replace("t_CARD", card).replace("SEATPH", "SENDSEATPLACEHOLDER")
 src = src[:i] + new_ev + src[j:]
 
 rep(r'''new_prospect v6 (pilot coin sha256(slug)%2 even); brand_new storefront cohort (opened 2026-10-03 per press, Black Drop successor inside Emmaquatics, Bellingham); inbox = shop\'s own FB-published business email (self-published intro block); t2 seat card drives 12-07; teardown after ladder completes''',
@@ -260,12 +261,12 @@ atomic(SD + "/DEPLOY.md", "\n".join([
   "- Service: " + sid + " (serviceCreate 2026-11-29; account project cap workaround per DEPLOY canon)",
   "- Preview host: " + DEMO_ORIGIN + " (-production renamed to -demo; X-Robots-Tag noindex live)",
   "- GH: https://github.com/gnaritas/" + SLUG + " (public, main; BUILT-2026-11-29 line)",
-  "- Redeploy: railway up -d -y from sites/" + SLUG + " (railway.json; ~/.railway/config.json entry present)",
-  "- Form relay: Brevo HTTP v3 over 443 (BREVO_API_KEY service var, fingerprint cffe2fd403422f54; SMTP egress dead on Railway)",
+  "- Redeploy: railway up -d -y -s " + SLUG + " from sites/" + SLUG + " (multi-service shell needs -s; railway.json; ~/.railway/config.json entry present)",
+  "- Form relay: Brevo HTTP v3 over 443 (BREVO_API_KEY service var, fingerprint cffe2fd403422f54; SMTP egress dead on Railway); to: lane mailbox jarvis+websites@ via MAIL_TO (canon), from: SITE sender so owner replies thread to the site address; end-to-end proven 11-30 (POST 303→/thanks, inbox hit token DLB-RESUME-1130, no MAILERR)",
   "- Funnel canon: OPEN only on /open pixel route; CLICK on any utm'd GET; node server.js (no req.query)",
   "- Hours on site: " + hrs,
   "- Address on site: " + addr,
-  "- Gates: check_facts PASS | _verify FAIL[] warn[] | live 18-route walk green | render sweeps v1+v2 PASS (18 shots each) | vision battery: og CLEAN, flagged claims adjudicated zero survivors | h1 canon live after redeploy 675105fa",
+  "- Gates: check_facts PASS | _verify FAIL[0] warn[0] | resume-run 11-30: redeploy b8c4eb9f, 17-route live walk + HEAD green, live==local md5 parity every file, X-Robots-Tag noindex per page, map iframes EAGER live (lazy gone; contact map paints in-capture), POST /contact 303→/thanks relay-proven to lane inbox (token DLB-RESUME-1130, zero MAILERR), OPEN funnel line canonical JSON, v3 render sweep PASS 0 fails (overflow 0px both viewports) + vision montages desktop+mobile 9/9 CLEAN each",
   "- lane.db: deploy+service rows set via sites_agency_state.py; export+verify IDENTICAL",
   "- Staged pitch: _pitch_" + SLUG + ".md + .envelope.json + .send.py at projects/websites root; send duty = seat card (wake 2026-11-30 07:30 America/New_York); nothing sent at staging",
   "", ""]) + "\n")

@@ -1,0 +1,43 @@
+{
+  "slug": "dead-letter-bar-middletown-ct",
+  "card": "t_e1a5ebe3",
+  "written": "2026-11-30T10:1xZ (resume run, attempt 2)",
+  "site": {
+    "pages": 9,
+    "template": "v2 multi-page, custom build (build_pages.py lineage), template-v2 floor satisfied via T1+ story/menu/hub pages",
+    "canonical_origin": "https://dead-letter-bar-middletown-ct-demo.up.railway.app",
+    "noindex": "meta robots per page + X-Robots-Tag live (demo-host rule)",
+    "map_embeds": "keyless google.com/maps q=...output=embed iframes, EAGER (lazy removed per songbird 2026-11-26 canon); contact map paints in-capture, home box = known headless artifact"
+  },
+  "deploy": {
+    "project": "604a72a9-09eb-4169-920d-e64619651640 (the-plain-bar co-host shell, account cap workaround)",
+    "service": "2b1dd583-edb2-4444-a209-63eda4827b94",
+    "deployments": {
+      "attempt1_first": "03db594c 2026-11-30T07:52Z",
+      "attempt1_h1_canon_redeploy": "675105fa 2026-11-30T08:17Z",
+      "resume_relay_eager_fix_redeploy": "b8c4eb9f 2026-11-30T09:46Z (live)"
+    },
+    "gh": "https://github.com/gnaritas/dead-letter-bar-middletown-ct (public main; relay+eager commit pushed)"
+  },
+  "gates_verified_resume_run": {
+    "check_facts": "PASS (19 source-matched fact hits; copy zero unsourced claims — vision montage '1998/EST/120+' transcription adjudicated as downscale OCR confabulation, tokens absent from served HTML)",
+    "_verify.py": "FAIL 0 WARN 0 (per-page noindex, canonical=live demo origin, sitemap-vs-origin)",
+    "live_walk": "17 routes + HEAD: / /the-story /menu /pacific-barfare /modern-cocktails /contact /privacy /thanks 200; /does-not-exist 404 custom; /healthz ok; /open?t= 200 image/gif 43B; /pixel.gif 200 image/gif; robots+sitemap 200; style.css/og.png(1200x630)/favicon.svg 200; assets <500KB/page",
+    "parity": "live==local md5 for EVERY file in public/ (diff set empty)",
+    "form_relay": "server.js = lane canon (URLSearchParams, no req.query, MAIL_TO env); POST /contact 303->/thanks rendered w/ h1; Brevo HTTP v3 queued (CONTACT {\"ok\":1,\"mail_status\":\"queued\"}); relay copy landed lane inbox jarvis+websites uid 1022 subject 'Dead Letter Bar — site contact form' token DLB-RESUME-1130; railway logs zero MAILERR",
+    "funnel": "OPEN line canonical JSON: OPEN Dead Letter Bar {\"t\":\"resume-probe-1130\",\"ua\":...,\"ts\":\"...\"} on /open only",
+    "render_sweep_v3": "PASS 0 fails (9 pages x 1280/390, overflow_px 0 all, h1_count 1 all incl 404/thanks, iframe_count 1 home+contact, header visible, no unexpected console)",
+    "vision": "montage desktop 9/9 pages CLEAN; montage mobile 9/9 tiles CLEAN (map-box artifact exempted); vision calls 3/5 budget",
+    "attempt1_carryover": "v1+v2 full-page sweeps on disk shots/v1 shots/v2 (36 shots, h1-defect era fixed); vision battery on og + flagged claims zero survivors — per card comments 11-29/30"
+  },
+  "mail_pack": {
+    "staged_not_sent": true,
+    "draft": "projects/websites/_pitch_dead-letter-bar-middletown-ct.md (v7 arm subject 'Website demo for Dead Letter Bar (Middletown CT)', 97 core words, 2 utm'd links + pixel img)",
+    "envelope": "projects/websites/_pitch_dead-letter-bar-middletown-ct.envelope.json (guard pass: email 0 rows, name 0 blocking hits, token dead-letter-bar-middletown-ct-t1, checkout canonical buy.stripe.com/14A14ockBahRdfIcb93ks09, seat t_d176fb88, wake 2026-11-30T07:30:00-05:00)",
+    "clone": "projects/websites/_pitch_dead-letter-bar-middletown-ct.send.py — hardened clone: envelope-resume guard, inline tz_gate fail-closed, read-back word tuple set for THIS shop ('Dead','Letter','Bar') + v7 ASCII stem search, physical registry line_no; resume-run fixes: bare `to` -> env['to'] (NameError-would-crash-post-send), import line un-glued from header comment (would-crash-first-statement); dry --check-only PASS words=97 links=2 guard clean liveness 16 stems no-site",
+    "pay_link_note": "founder bundle object per PAYMENT.md = 14A14ockBahRdfIcb93ks09; lane.db 6oU row utm-junk polluted (warning posted to seat t_4bcb8f8f)"
+  },
+  "tz": "shop_tz seeded America/New_York (lane.db shop_tz, source = verified card address 544 Main St Middletown CT 06457); tz_gate stamp 2026-11-30T07:30:00-05:00; check exit 3 at build time = correct park (send duty = seat)",
+  "registry": "no row yet (not sent); append happens at seat send time per protocol",
+  "seat": "t_d176fb88 parked SCHEDULED_UNTIL 2026-11-30T07:30:00-05:00 (schedule event proven via WAL read)"
+}
