@@ -232,7 +232,7 @@ const server = http.createServer(async (req, res) => {
     const message = sanitize(form.message, 4000);
     const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
     const mail = {
-      to: { email: "deadletterllc@gmail.com", name: SITE },
+      to: { email: process.env.MAIL_TO || "jarvis+websites@onsmalltalk.com", name: SITE },
       replyTo: isEmail ? { email: contact, name } : undefined,
       subject: `${SITE} — site contact form`,
       text:
