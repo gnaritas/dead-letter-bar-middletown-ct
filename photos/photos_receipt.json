@@ -1,0 +1,82 @@
+{
+ "slug": "dead-letter-bar-middletown-ct",
+ "biz": "Dead Letter Bar",
+ "detail_name": "Dead Letter Bar",
+ "matched_name": "Dead Letter Bar",
+ "matched_addr": "544 Main St, Middletown, CT 06457",
+ "fid": "0x89e64b0015d325d3:0xf7dfaf7e9490786c",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-04T08:04:00-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtmqPq_q8uMteKAT-GxB3QVF0l9jEKn_KJg6dzfV2xMoe04hmUvQSOFLCZ9yNdzxdGzC8fCHCTMZd8nOM5T_EpuNzZ8oDvxpskoW5gygUvs_2bLZvk_QT38jTalC3u6sJCqRPLUV8bttJM=w900-h675-p-k-no",
+   "bytes": 116094,
+   "w": 800,
+   "h": 600,
+   "sha256": "47de9f113057991c",
+   "verdict": "MATCH \u2014 night exterior of the own storefront; window lettering reads \"Dead Letter\" in red serif caps (verified legible post-recompress), door number 544 matches 544 Main St; no other business signage in frame; soft low-light phone shot, no watermark/UI",
+   "alt": "Dead Letter Bar storefront at night with red \"Dead Letter\" window lettering and the number 544",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtmqPq_q8uMteKAT-GxB3QVF0l9jEKn_KJg6dzfV2xMoe04hmUvQSOFLCZ9yNdzxdGzC8fCHCTMZd8nOM5T_EpuNzZ8oDvxpskoW5gygUvs_2bLZvk_QT38jTalC3u6sJCqRPLUV8bttJM=w900-h675-p-k-no"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPUpuQvEinkgFVeq5vBXae6X4XvaQYxPayfOCHIwyEwTMRhFzCZj8UqZWtLbU7da6RKOufp3zaUbSamZU53WeORZUnr8wQk-jAh2DynFndJAloE08t4z9y7CsNrhziagfFBD34sVAAq_ij=w900-h675-p-k-no",
+   "bytes": 116808,
+   "w": 900,
+   "h": 675,
+   "sha256": "4a4a789d9d05390e",
+   "verdict": "MATCH \u2014 own cocktail-and-plates overhead table shot (coupe with rosemary, rice bowl, fried pastry triangles); no text in frame; no foreign business signage",
+   "alt": "A coupe cocktail with rosemary, a rice bowl and fried pastry triangles on a dark wood table",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPUpuQvEinkgFVeq5vBXae6X4XvaQYxPayfOCHIwyEwTMRhFzCZj8UqZWtLbU7da6RKOufp3zaUbSamZU53WeORZUnr8wQk-jAh2DynFndJAloE08t4z9y7CsNrhziagfFBD34sVAAq_ij=w900-h675-p-k-no"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLelwqyShWS8h9M7TIc7eJ3VFuQ8SEqcHjBbHLo2zPc1dvlr3L9NkeCIP5icANnYNOpAr00OTL3uPmB_fGIT80-sAmrfj4JVpMjDjlcdVIAMvWIL7zP3-84rnaVkqnCXDnEc_uxSdYuqFlMr=w900-h675-p-k-no",
+   "bytes": 119686,
+   "w": 720,
+   "h": 540,
+   "sha256": "e5d051d22e47e866",
+   "verdict": "MATCH \u2014 own overhead spread of share plates (sesame wings, cucumber salad, rice bowls, fries) with paper-umbrella cocktail; packet print illegible; no business signage",
+   "alt": "Overhead spread of share plates \u2014 sesame-glazed wings, cucumber salad, rice bowls and fries \u2014 with a paper-umbrella cocktail",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLelwqyShWS8h9M7TIc7eJ3VFuQ8SEqcHjBbHLo2zPc1dvlr3L9NkeCIP5icANnYNOpAr00OTL3uPmB_fGIT80-sAmrfj4JVpMjDjlcdVIAMvWIL7zP3-84rnaVkqnCXDnEc_uxSdYuqFlMr=w900-h675-p-k-no"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzAGurrSN3JTFSxlTkqR4vbDYMkZU421OH1j7MWcdFRG22wY71lu-Bo3a8VogHAB_iKN6coE11XMW3uwNzLFLLOokCLqKHluQ6x2CrNL7tHAgqGs0QL8NHt7hFAz3pRMpGBPiCjEtYcN8=w900-h675-p-k-no",
+   "bytes": 126302,
+   "w": 800,
+   "h": 600,
+   "sha256": "75acec1c66576c3b",
+   "verdict": "MATCH \u2014 own cucumber-salad close-up with glazed wings at frame edge; no text; no foreign business signage",
+   "alt": "A black bowl of cucumber salad flecked with red chili flakes on white paper, with glazed wings below",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzAGurrSN3JTFSxlTkqR4vbDYMkZU421OH1j7MWcdFRG22wY71lu-Bo3a8VogHAB_iKN6coE11XMW3uwNzLFLLOokCLqKHluQ6x2CrNL7tHAgqGs0QL8NHt7hFAz3pRMpGBPiCjEtYcN8=w900-h675-p-k-no"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0FuWz0akvFk-ezvQFIXcGnRKFTbRSkcYflFGZnX7KD1kMu48U1X4WLxTmX7esxf4AdVDcR5ua6T6aROgpAemGPQuCds252R9lT7vIBb-7yh3UOZCZvcGBTHB2OCd32cXspFzQSA4c1elh=w900-h675-p-k-no",
+   "bytes": 104468,
+   "w": 900,
+   "h": 675,
+   "sha256": "8d0eda70ba023055",
+   "verdict": "MATCH \u2014 bartender pouring through a strainer; partial orange block lettering \"ED\" plus round stag emblem on the bar back, consistent with Dead Letter Bar branding; no other business name legible",
+   "alt": "A bartender pouring a golden cocktail through a strainer, with orange lettering and a stag emblem on the bar back",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0FuWz0akvFk-ezvQFIXcGnRKFTbRSkcYflFGZnX7KD1kMu48U1X4WLxTmX7esxf4AdVDcR5ua6T6aROgpAemGPQuCds252R9lT7vIBb-7yh3UOZCZvcGBTHB2OCd32cXspFzQSA4c1elh=w900-h675-p-k-no"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSCigvknyR9v1VGLR7zMkeiktO_qUfKjD7F0iWsjuztntsSPQEE1fjv3ZgYhuLaAnd_hjqxUgptMzj7-6uSdZq0kugO9tT3h3kx0fsJ_ewZlTv7ovsiwolKg6VTUYRT6TU91IWqfuchyrm=w900-h675-p-k-no",
+   "bytes": 99713,
+   "w": 900,
+   "h": 675,
+   "sha256": "799ac95b7e8f0b06",
+   "verdict": "MATCH \u2014 own dining-room table scene with three cocktails and a patron arm; no text; no foreign business signage",
+   "alt": "Three cocktails on a white napkin at a table \u2014 a creamy tall drink, a coupe and a short tumbler \u2014 with the dining room behind",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSCigvknyR9v1VGLR7zMkeiktO_qUfKjD7F0iWsjuztntsSPQEE1fjv3ZgYhuLaAnd_hjqxUgptMzj7-6uSdZq0kugO9tT3h3kx0fsJ_ewZlTv7ovsiwolKg6VTUYRT6TU91IWqfuchyrm=w900-h675-p-k-no"
+  }
+ ],
+ "photos_available_on_listing": 10,
+ "gallery_eligible": 6,
+ "signage_note": "All 6 shipped photos are the shop's OWN Google Maps listing photos (fid 0x89e64b0015d325d3:0xf7dfaf7e9490786c; listing name \"Dead Letter Bar\", address 544 Main St, Middletown CT 06457 \u2014 exact match to site NAP; harvester detail-name gate passed). photo-1 exterior window lettering \"Dead Letter\" + door 544 verified legible post-recompress; photo-5 partial \"ED\" lettering + stag emblem consistent with own branding. No former-tenant signage (Hot Rod's Spotlight Lounge / Hair of the Dog / Keagan's Irish Pub) in any frame; zero logo/flyer graphics; zero watermarks; zero HOLD triggers. photo-1/3/4 recompressed via sips to the <=128KB spec (800/720px wide)."
+}
